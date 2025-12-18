@@ -1,0 +1,31 @@
+android_library_import {
+    name: "coil-base",
+    aars: ["coil-base-2.5.0.aar"],
+
+    sdk_version: "current",
+    min_sdk_version: "21",
+
+    static_libs: [
+        "androidx.annotation_annotation",
+        "androidx.appcompat_appcompat",
+        "androidx.core_core-ktx",
+        "androidx.exifinterface_exifinterface",
+        "androidx.lifecycle_lifecycle-runtime-ktx",
+        "kotlinx-coroutines-android",
+        "kotlinx-coroutines-core",
+        "okhttp4",
+        "okio-lib",
+    ],
+}
+
+android_library_import {
+    name: "coil",
+    aars: ["coil-2.5.0.aar"],
+
+    sdk_version: "current",
+    min_sdk_version: "21",
+
+    static_libs: [
+        "coil-base",
+    ],
+}
